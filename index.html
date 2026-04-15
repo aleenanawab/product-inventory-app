@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Product Inventory</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen p-8">
+
+<div class="max-w-7xl mx-auto">
+
+<h1 class="text-4xl font-bold text-center mb-8">
+Product Inventory Dashboard
+</h1>
+
+<!-- ADD PRODUCT FORM -->
+
+<div class="bg-gray-800 p-6 rounded-lg mb-8">
+
+<h2 class="text-xl mb-4">Add Product</h2>
+
+<form id="productForm" class="grid grid-cols-2 gap-4">
+
+<input id="title" placeholder="Title"
+class="p-2 bg-gray-700 rounded"/>
+
+<input id="price" placeholder="Price"
+class="p-2 bg-gray-700 rounded"/>
+
+<input id="category" placeholder="Category"
+class="p-2 bg-gray-700 rounded"/>
+
+<input id="image" placeholder="Image URL"
+class="p-2 bg-gray-700 rounded"/>
+
+<textarea id="description"
+placeholder="Description"
+class="p-2 bg-gray-700 rounded col-span-2"></textarea>
+
+<button
+class="bg-blue-600 hover:bg-blue-700 p-2 rounded col-span-2">
+Add Product
+</button>
+
+</form>
+
+</div>
+
+<!-- FILTER -->
+
+<div class="mb-6">
+
+<select id="categoryFilter"
+class="bg-gray-800 p-2 rounded">
+
+<option value="all">All Categories</option>
+<option value="electronics">Electronics</option>
+<option value="jewelery">Jewelery</option>
+<option value="men's clothing">Men Clothing</option>
+<option value="women's clothing">Women Clothing</option>
+
+</select>
+
+</div>
+
+<!-- LOADING -->
+
+<div id="loading" class="text-center hidden mb-6">
+Loading products...
+</div>
+
+<!-- PRODUCT GRID -->
+
+<div id="productGrid"
+class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
